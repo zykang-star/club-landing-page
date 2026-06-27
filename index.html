@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="星火编程社 - 校园技术社团展示页，适合接单演示简单网站制作能力。"
+    />
+    <title>星火编程社 | 校园技术社团</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav">
+        <a class="logo" href="#top">星火编程社</a>
+        <div class="nav-links">
+          <a href="#about">关于我们</a>
+          <a href="#activities">活动</a>
+          <a href="#projects">项目</a>
+          <a href="#contact">联系</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <p class="badge">Campus Tech Club</p>
+        <h1>用代码点亮校园生活</h1>
+        <p class="hero-text">
+          我们是一个面向在校学生的编程社团，定期举办技术分享、项目实战和编程马拉松。
+          这个页面是一个可交付的静态网站示例，可直接改成社团、小店或个人主页。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">加入社团</a>
+          <a class="btn btn-secondary" href="#projects">查看项目</a>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="section-head">
+          <h2>关于我们</h2>
+          <p>从 0 基础到能做出小项目，我们一起进步。</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <h3>技术分享</h3>
+            <p>每周一次线下/线上分享，主题包括 Python、Web 前端、Git 和 AI 工具使用。</p>
+          </article>
+          <article class="card">
+            <h3>项目实战</h3>
+            <p>组队完成小型网站、自动化脚本、数据处理工具，积累真实作品。</p>
+          </article>
+          <article class="card">
+            <h3>竞赛备赛</h3>
+            <p>组织算法训练、黑客松组队和简历修改，帮助成员找到实习机会。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="activities" class="section section-alt">
+        <div class="section-head">
+          <h2>近期活动</h2>
+          <p>可直接替换成你的社团、工作室或店铺活动信息。</p>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="time">03/12</span>
+            <div>
+              <h3>Python 自动化入门</h3>
+              <p>学习 Excel 合并、批量重命名、简单爬虫基础。</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="time">03/20</span>
+            <div>
+              <h3>静态网站制作 Workshop</h3>
+              <p>2 小时做出一个可部署的个人主页或社团介绍页。</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="time">04/02</span>
+            <div>
+              <h3>春季项目展示日</h3>
+              <p>成员展示接单项目、课程项目和开源贡献。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="section-head">
+          <h2>成员项目</h2>
+          <p>这些 GitHub 项目也可以换成你自己的仓库链接。</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <h3>Excel Merge Tool</h3>
+            <p>批量合并 Excel 文件，适合社团财务和活动报名数据处理。</p>
+            <a href="https://github.com/" target="_blank" rel="noreferrer">查看仓库</a>
+          </article>
+          <article class="card">
+            <h3>Batch File Renamer</h3>
+            <p>带预览模式的批量重命名脚本，避免误操作。</p>
+            <a href="https://github.com/" target="_blank" rel="noreferrer">查看仓库</a>
+          </article>
+          <article class="card">
+            <h3>Club Landing Page</h3>
+            <p>当前这个展示页，可直接改成商家官网或个人作品集。</p>
+            <a href="https://github.com/" target="_blank" rel="noreferrer">查看仓库</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section section-alt">
+        <div class="contact-box">
+          <h2>联系我们</h2>
+          <p>邮箱：club.demo@example.com</p>
+          <p>微信：campus-code-club</p>
+          <p>地址：XX大学 信息楼 A101</p>
+          <form class="contact-form" onsubmit="return handleSubmit(event)">
+            <label>
+              姓名
+              <input type="text" name="name" placeholder="你的姓名" required />
+            </label>
+            <label>
+              邮箱
+              <input type="email" name="email" placeholder="name@example.com" required />
+            </label>
+            <label>
+              留言
+              <textarea name="message" rows="4" placeholder="想了解的活动或项目"></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit">发送留言</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2025 星火编程社 · Demo Landing Page for Freelance Portfolio</p>
+    </footer>
+
+    <script>
+      function handleSubmit(event) {
+        event.preventDefault();
+        alert("这是演示表单，不会真正发送。接单时可改成邮件链接或后端接口。");
+        return false;
+      }
+    </script>
+  </body>
+</html>
